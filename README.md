@@ -114,20 +114,32 @@ Bagian ini mengatur berkas PDF resmi yang bisa diunduh oleh pengunjung pada bagi
 
 ---
 
-### 4.7 Cara Memasang Tema Website dari File `.zip` (Jika Baru Pertama Kali Pasang)
+### 4.7 Cara Mengunduh dan Memasang Tema Website dari File `.zip`
 
-Langkah ini hanya dilakukan apabila website baru dipindahkan ke tempat baru atau tema perlu dipasang ulang:
+Jika Anda membutuhkan file tema siap pasang tanpa harus mengunduh seluruh isi folder proyek:
 
-1. Siapkan berkas tema berbentuk `.zip` (`arthamasgraha-group.zip`).
-2. Masuk ke halaman pengelola WordPress (`/wp-admin`).
-3. Pada menu sebelah kiri, klik **Appearance**, lalu klik **Themes**.
-4. Klik tombol **Add New** di bagian atas, lalu klik **Upload Theme**.
-5. Klik **Choose File**, pilih file `arthamasgraha-group.zip`, lalu klik **Install Now**.
-6. Setelah proses selesai, klik **Activate** agar tampilan website langsung aktif.
+1. **Unduh File Tema (`.zip`)**:
+   - Melalui halaman **Releases** di sebelah kanan repositori GitHub ini, unduh berkas `arthamasgraha-group.zip`.
+   - Atau jika membuat ulang dari komputer lokal, jalankan `bash scripts/package-theme.sh` sehingga file jadi tersimpan di `dist/arthamasgraha-group.zip`.
+2. **Pasang di WordPress (`/wp-admin`)**:
+   - Masuk ke halaman pengelola WordPress (`https://arthamasgraha.com/wp-admin`).
+   - Pada menu sebelah kiri, klik **Appearance**, lalu klik **Themes**.
+   - Klik tombol **Add New** di bagian atas, lalu klik **Upload Theme**.
+   - Klik **Choose File**, pilih file `arthamasgraha-group.zip`, lalu klik **Install Now**.
+   - Setelah proses selesai, klik **Activate** agar tampilan website langsung aktif.
 
 ---
 
-## 5. Aturan Aman Saat Mengelola Website
+## 5. Struktur Folder Repositori
+
+1. `theme/arthamasgraha-group/`: Berisi seluruh berkas tema WordPress utama (halaman depan, pengaturan group, formulir isian, gambar, dan gaya tampilan).
+2. `docs/`: Berisi diagram alur pengelolaan website (`alur_pengelolaan_website.png`).
+3. `scripts/`: Berisi alat bantu untuk membungkus tema menjadi file `.zip` siap pasang (`package-theme.sh`).
+4. `preview/`: Berisi mode pratinjau lokal sebelum tema dipasang ke website utama.
+
+---
+
+## 6. Aturan Aman Saat Mengelola Website
 
 1. Gunakan foto dengan ukuran file yang wajar (disarankan di bawah `1 MB`) agar website tetap ringan dan cepat dibuka oleh pengunjung dari ponsel.
 2. Jangan sembarangan menghapus atau menonaktifkan menu **Plugins** maupun mengubah menu **Appearance -> Theme File Editor** karena dapat membuat tampilan website berubah atau tidak tampil.
