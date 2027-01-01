@@ -1,0 +1,16 @@
+dist/
+*.zip
+*.pdf
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+vendor/
+.env
+.env.*
+.vscode/
+.idea/
+*.swp
+*.bak
+*.tmp
+preview/*.log
